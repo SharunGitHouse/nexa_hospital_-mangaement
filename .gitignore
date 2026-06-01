@@ -1,0 +1,11 @@
+.vs/
+bin/
+obj/
+logs/
+artifacts/
+src/HMS.Api/App_Data/DataProtectionKeys/
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
