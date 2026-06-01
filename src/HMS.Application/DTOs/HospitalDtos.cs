@@ -2,7 +2,6 @@ using HMS.Domain.Enums;
 
 namespace HMS.Application.Contracts;
 
-
 public sealed record PatientDto(Guid Id, string PatientNumber, string FirstName, string LastName, Gender Gender, DateOnly DateOfBirth, string PhoneNumber, string Email, string BloodGroup, string MedicalHistory, string EmergencyContactName, string EmergencyContactPhone, string InsuranceProvider, string InsurancePolicyNumber);
 public sealed record CreatePatientDto(string FirstName, string LastName, Gender Gender, DateOnly DateOfBirth, string PhoneNumber, string Email, string Address, string BloodGroup, string Allergies, string MedicalHistory, string EmergencyContactName, string EmergencyContactPhone, string InsuranceProvider, string InsurancePolicyNumber);
 public sealed record UpdatePatientDto(string FirstName, string LastName, Gender Gender, DateOnly DateOfBirth, string PhoneNumber, string Email, string Address, string BloodGroup, string Allergies, string MedicalHistory, string EmergencyContactName, string EmergencyContactPhone, string InsuranceProvider, string InsurancePolicyNumber);
